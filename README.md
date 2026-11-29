@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" alt="Coding.Protection.Problems icon" width="120"></p>
+
 # Coding and protection of information problems
 
 Solutions to problems from a "Coding and protection of information" university course, implemented as small .NET 9 console applications with Spectre.Console output and unit tests.
